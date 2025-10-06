@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spin the flower!</title>
+  <link rel="stylesheet" href="Style/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    integrity="sha512-NhSC1YmyruXifcj/KFRWoC561YpHpc5Jtzgvbuzx5VozKpWvQ+4nXhPdFgmx8xqexRcpAglTj9sIBWINXa8x5w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.cdnfonts.com/css/moirai-one" rel="stylesheet">
+</head>
+
+<body>
+
+  <svg class="flower" viewBox="0 0 100 100">
+    <g class="pink-petals" stroke="black" stroke-width="0.5" fill="pink">
+      <ellipse cx="70" cy="50" rx="15" ry="10" />
+      <ellipse cx="30" cy="50" rx="15" ry="10" />
+      <ellipse cx="50" cy="70" rx="10" ry="15" />
+      <ellipse cx="50" cy="30" rx="10" ry="15" />
+    </g>
+
+    <g class="blue-petals" stroke="black" stroke-width="0.5" fill="blue">
+      <ellipse cx="30" cy="70" rx="15" ry="10" transform="rotate(130 55 60)" />
+      <ellipse cx="70" cy="70" rx="15" ry="10" transform="rotate(230 45 62)" />
+      <ellipse cx="30" cy="30" rx="15" ry="10" transform="rotate(230 55 40)" />
+      <ellipse cx="70" cy="30" rx="15" ry="10" transform="rotate(130 45 38)" />
+    </g>
+
+    <circle class="flower-body" cx="50" cy="50" r="15" fill="yellow" stroke="black" stroke-width="0.5" />
+
+    <path class="mouth" d="M42,55 Q50,70 58,55 Q50,60 42,55" fill="red" stroke="black" stroke-width="0.5" />
+
+    <ellipse class="eye-left" cx="45" cy="45" rx="2" ry="3" fill="black" />
+    <ellipse class="eye-right" cx="55" cy="45" rx="2" ry="3" fill="black" />
+    <circle class="iris-left" cx="44.5" cy="44" r="0.8" fill="white" />
+    <circle class="iris-right" cx="54.5" cy="44" r="0.8" fill="white" />
+
+    <circle class="cheek" cx="42" cy="52" r="2" />
+    <circle class="cheek" cx="58" cy="52" r="2" />
+
+    <text class="message" x="50" y="90">I'm sooo dizzyyy!!!</text>
+  </svg>
+
+  <div class="text">
+    <h1>Hover over the flower!</h1>
+  </div>
+
+</body>
+
+</html>

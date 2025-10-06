@@ -1,0 +1,184 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: linear-gradient(#efffc4, #c4c4ff);
+}
+
+.flower {
+  width: 58%;
+  height: auto;
+  margin-top: 50px;
+}
+
+@keyframes Changecolorblue {
+  25% {
+    fill: #dcdefa;
+  }
+
+  50% {
+    fill: #a4abfc;
+  }
+
+  75% {
+    fill: #6d78f2;
+  }
+
+  100% {
+    fill: #2536f5;
+  }
+}
+
+.blue-petals {
+  animation: Changecolorblue 3s infinite ease-in-out alternate;
+}
+
+@keyframes Changecolorpink {
+  25% {
+    fill: #fad2fc;
+  }
+
+  50% {
+    fill: #f89afc;
+  }
+
+  75% {
+    fill: #f257fa;
+  }
+
+  100% {
+    fill: #eb0af7;
+  }
+}
+
+.pink-petals {
+  animation: Changecolorpink 3s infinite ease-in-out alternate-reverse;
+}
+
+@keyframes move-iris-left {
+  0% {
+    cx: 44.5;
+  }
+
+  50% {
+    cx: 45.5;
+  }
+
+  100% {
+    cx: 44.5;
+  }
+}
+
+.iris-left {
+  animation: move-iris-left 3s infinite ease-in-out;
+}
+
+@keyframes move-iris-right {
+  0% {
+    cx: 54.5;
+  }
+
+  50% {
+    cx: 55.5;
+  }
+
+  100% {
+    cx: 54.5;
+  }
+}
+
+.iris-right {
+  animation: move-iris-right 3s infinite ease-in-out;
+}
+
+@keyframes spin-flower {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.flower:hover {
+  animation: spin-flower 3s infinite linear;
+}
+
+.cheek {
+  fill: pink;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.flower:hover .cheek {
+  opacity: 1;
+}
+
+@keyframes iris-surprise {
+  0% {
+    cx: 44.5;
+  }
+
+  100% {
+    cx: 46;
+  }
+}
+
+@keyframes iris-surprise-right {
+  0% {
+    cx: 54.5;
+  }
+
+  100% {
+    cx: 53;
+  }
+}
+
+.flower:hover .iris-left {
+  animation: iris-surprise 0.3s forwards;
+}
+
+.flower:hover .iris-right {
+  animation: iris-surprise-right 0.3s forwards;
+}
+
+@keyframes spin-flower {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.flower:hover {
+  animation: spin-flower 2s infinite linear;
+}
+
+.message {
+  font-size: 6px;
+  font-family: Arial, sans-serif;
+  fill: black;
+  text-anchor: middle;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.flower:hover .message {
+  opacity: 1;
+}
+
+.text {
+  position: absolute;
+  top: 50px;
+  font-family: 'Moirai One', sans-serif;
+  font-size: 36px;
+  color: black;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.flower:hover + .text {
+  display: none;
+}
